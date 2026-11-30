@@ -36,7 +36,7 @@ export default function PaginaQuestoes() {
       const queryParams = new URLSearchParams(filtros).toString();
 
       const resposta = await fetch(
-        `'http://localhost:3000/questoes'/enem?${queryParams}`,
+        `${API_URL}/questoes/enem?${queryParams}`,
         {
           method: 'GET',
           headers: {

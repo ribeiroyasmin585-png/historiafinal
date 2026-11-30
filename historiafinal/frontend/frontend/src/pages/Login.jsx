@@ -15,7 +15,7 @@ export default function Login() {
 
     try {
 
-      const r = await fetch('http://localhost:3000/auth/login', {
+      const r = await fetch(`${API_URL}/auth/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
