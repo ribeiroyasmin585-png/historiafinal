@@ -1,4 +1,4 @@
-const pool = require('../config/databese'); // Importa a conexão com o banco
+const pool = require('../config/database'); // Importa a conexão com o banco
 
 const buscarComFiltros = async (filtros) => {
   const { vestibular, ano, topico, dificuldade } = filtros; // Recebe os filtros
