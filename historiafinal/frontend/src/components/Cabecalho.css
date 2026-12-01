@@ -157,3 +157,67 @@
     text-align: center;
   }
 }
+
+/* ===== CABEÇALHO MOBILE ===== */
+
+@media (max-width: 768px) {
+  .cabecalho-container {
+    padding: 14px 16px;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .cabecalho-logo-wrapper {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .cabecalho-logo-icone {
+    font-size: 30px;
+  }
+
+  .cabecalho-logo-texto h1 {
+    font-size: 17px;
+  }
+
+  .cabecalho-logo-texto p {
+    font-size: 9px;
+  }
+
+  .cabecalho-nav {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .cabecalho-link {
+    font-size: 11px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cabecalho-container {
+    padding: 12px 10px;
+  }
+
+  .cabecalho-logo-wrapper {
+    flex-direction: row;
+  }
+
+  .cabecalho-nav {
+    gap: 8px;
+  }
+
+  .cabecalho-link {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+
+  .btn-sair {
+    width: auto;
+    padding: 7px 12px;
+  }
+}

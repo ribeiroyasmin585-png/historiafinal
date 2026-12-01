@@ -67,3 +67,45 @@
 .botao-corrigir:hover {
   background: #d46f15;
 }
+
+/* ===== PÁGINAS DE QUESTÕES MOBILE ===== */
+
+@media (max-width: 768px) {
+  .barra-filtros-topo {
+    padding: 15px;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .seletor-historico {
+    width: 100%;
+    min-height: 44px;
+    font-size: 14px;
+  }
+
+  .conteudo-questoes {
+    width: 100%;
+    margin: 20px auto;
+    padding: 0 14px;
+  }
+
+  .titulo-caderno {
+    margin-bottom: 20px;
+    padding-left: 12px;
+  }
+
+  .titulo-caderno-texto {
+    font-size: 19px;
+  }
+
+  .mensagem-sem-questoes {
+    padding: 30px 15px;
+    font-size: 14px;
+  }
+
+  .botao-corrigir {
+    min-height: 48px;
+    padding: 14px;
+    font-size: 15px;
+  }
+}

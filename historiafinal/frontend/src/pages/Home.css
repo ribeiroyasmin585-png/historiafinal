@@ -230,3 +230,143 @@
   margin: 0;
   letter-spacing: 1px;
 }
+
+/* ===== HOME RESPONSIVA ===== */
+
+@media (max-width: 768px) {
+  .hero-secao {
+    min-height: 650px;
+    height: auto;
+    padding: 50px 18px;
+    background-position: center;
+  }
+
+  .hero-emoji {
+    font-size: 32px;
+  }
+
+  .hero-titulo {
+    font-size: clamp(38px, 10vw, 54px);
+    letter-spacing: 1px;
+  }
+
+  .hero-subtitulo {
+    font-size: clamp(15px, 4vw, 20px);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+  }
+
+  .hero-texto {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+  }
+
+  .btn-comecar {
+    min-height: 46px;
+    margin-bottom: 30px;
+  }
+
+  .recursos-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+    width: 100%;
+  }
+
+  .recurso-card {
+    width: 100%;
+  }
+
+  .recurso-circulo {
+    width: 55px;
+    height: 55px;
+  }
+
+  .recurso-texto {
+    font-size: 11px;
+  }
+
+  .quem-somos-secao {
+    padding-top: 40px;
+  }
+
+  .quem-somos-titulo {
+    font-size: 27px;
+  }
+
+  .quem-somos-paragrafo {
+    font-size: 15px;
+    line-height: 1.7;
+    padding: 0 20px;
+  }
+
+  .quem-somos-slogan {
+    font-size: 23px;
+    margin: 25px 10px 40px;
+  }
+
+  .equipe-bloco {
+    padding: 35px 15px;
+  }
+
+  .equipe-titulo {
+    font-size: 27px;
+    margin-bottom: 25px;
+  }
+
+  .equipe-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .membro-card {
+    width: 100%;
+    padding: 18px 8px;
+  }
+
+  .membro-foto-container {
+    width: 75px;
+    height: 75px;
+  }
+
+  .membro-nome {
+    font-size: 12px;
+  }
+
+  .membro-cargo {
+    font-size: 9px;
+  }
+
+  .rodape-container {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 20px 15px;
+  }
+
+  .rodape-citacao {
+    text-align: center;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-secao {
+    padding: 40px 12px;
+  }
+
+  .hero-titulo {
+    font-size: 36px;
+  }
+
+  .equipe-container {
+    grid-template-columns: 1fr;
+  }
+
+  .membro-card {
+    max-width: 240px;
+    margin: auto;
+  }
+}

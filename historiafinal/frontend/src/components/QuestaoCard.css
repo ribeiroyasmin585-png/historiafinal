@@ -105,3 +105,64 @@
     box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
     line-height: 1.4;
 }
+
+/* ===== QUESTÕES NO CELULAR ===== */
+
+@media (max-width: 768px) {
+  .questao-card {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+  }
+
+  .enunciado {
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .info-container {
+    gap: 6px;
+  }
+
+  .info-tag {
+    font-size: 11px;
+  }
+
+  .opcao {
+    padding: 14px 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 48px;
+  }
+
+  .opcao input {
+    margin-right: 10px;
+  }
+
+  .feedback {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .explicacao {
+    padding: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .questao-card {
+    padding: 13px;
+  }
+
+  .enunciado {
+    font-size: 14px;
+  }
+
+  .opcao {
+    font-size: 13px;
+  }
+}
