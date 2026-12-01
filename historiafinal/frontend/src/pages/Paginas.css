@@ -68,43 +68,45 @@
   background: #d46f15;
 }
 
-/* ===== PÁGINAS DE QUESTÕES MOBILE ===== */
+/* ===== LISTAGEM DE QUESTÕES NO CELULAR ===== */
 
 @media (max-width: 768px) {
   .barra-filtros-topo {
-    padding: 15px;
-    flex-direction: column;
-    gap: 12px;
+    padding: 12px;
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .seletor-historico {
     width: 100%;
-    min-height: 44px;
-    font-size: 14px;
+    min-height: 42px;
+    font-size: 13px;
   }
 
   .conteudo-questoes {
     width: 100%;
+    max-width: 100%;
     margin: 20px auto;
-    padding: 0 14px;
+    padding: 0 12px;
   }
 
   .titulo-caderno {
     margin-bottom: 20px;
-    padding-left: 12px;
+    padding-left: 10px;
   }
 
   .titulo-caderno-texto {
     font-size: 19px;
+    overflow-wrap: anywhere;
   }
 
   .mensagem-sem-questoes {
-    padding: 30px 15px;
-    font-size: 14px;
+    padding: 30px 12px;
+    font-size: 13px;
   }
 
   .botao-corrigir {
-    min-height: 48px;
+    width: 100%;
     padding: 14px;
     font-size: 15px;
   }

@@ -158,66 +158,63 @@
   }
 }
 
-/* ===== CABEÇALHO MOBILE ===== */
+/* ===== CABEÇALHO ADAPTADO PARA CELULAR ===== */
 
 @media (max-width: 768px) {
   .cabecalho-container {
-    padding: 14px 16px;
-    flex-direction: column;
-    gap: 14px;
+    padding: 10px 14px;
+    gap: 10px;
   }
 
   .cabecalho-logo-wrapper {
     flex-direction: row;
-    gap: 10px;
+    justify-content: center;
+    gap: 8px;
   }
 
   .cabecalho-logo-icone {
-    font-size: 30px;
+    font-size: 25px;
   }
 
   .cabecalho-logo-texto h1 {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .cabecalho-logo-texto p {
-    font-size: 9px;
+    font-size: 8px;
+    letter-spacing: 0.5px;
   }
 
   .cabecalho-nav {
     width: 100%;
     flex-direction: row;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 14px;
   }
 
   .cabecalho-link {
     font-size: 11px;
-    padding: 6px;
-  }
-}
-
-@media (max-width: 480px) {
-  .cabecalho-container {
-    padding: 12px 10px;
-  }
-
-  .cabecalho-logo-wrapper {
-    flex-direction: row;
-  }
-
-  .cabecalho-nav {
-    gap: 8px;
-  }
-
-  .cabecalho-link {
-    font-size: 10px;
-    letter-spacing: 0;
+    padding: 5px 2px;
   }
 
   .btn-sair {
     width: auto;
-    padding: 7px 12px;
+    padding: 5px 15px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cabecalho-container {
+    padding: 9px 8px;
+  }
+
+  .cabecalho-nav {
+    gap: 10px;
+  }
+
+  .cabecalho-link {
+    font-size: 10px;
   }
 }

@@ -235,19 +235,22 @@
 
 @media (max-width: 768px) {
   .hero-secao {
-    min-height: 650px;
+    width: 100%;
     height: auto;
-    padding: 50px 18px;
-    background-position: center;
+    min-height: 0;
+    padding: 35px 16px;
+    justify-content: center;
   }
 
   .hero-emoji {
-    font-size: 32px;
+    font-size: 30px;
+    margin-bottom: 8px;
   }
 
   .hero-titulo {
-    font-size: clamp(38px, 10vw, 54px);
+    font-size: clamp(36px, 10vw, 52px);
     letter-spacing: 1px;
+    max-width: 100%;
   }
 
   .hero-subtitulo {
@@ -257,52 +260,60 @@
   }
 
   .hero-texto {
+    width: 100%;
+    max-width: 450px;
     font-size: 15px;
-    line-height: 1.7;
+    line-height: 1.5;
     margin-bottom: 25px;
   }
 
   .btn-comecar {
-    min-height: 46px;
     margin-bottom: 30px;
+    padding: 10px 22px;
+    font-size: 15px;
   }
 
   .recursos-container {
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px 12px;
-    width: 100%;
+    justify-items: center;
+    gap: 25px 12px;
+    margin-bottom: 0;
   }
 
   .recurso-card {
     width: 100%;
+    max-width: 150px;
   }
 
   .recurso-circulo {
-    width: 55px;
-    height: 55px;
+    width: 60px;
+    height: 60px;
+    font-size: 23px;
   }
 
   .recurso-texto {
     font-size: 11px;
+    line-height: 1.4;
   }
 
   .quem-somos-secao {
-    padding-top: 40px;
+    padding-top: 35px;
   }
 
   .quem-somos-titulo {
-    font-size: 27px;
+    font-size: 26px;
   }
 
   .quem-somos-paragrafo {
     font-size: 15px;
-    line-height: 1.7;
-    padding: 0 20px;
+    padding: 0 18px;
+    line-height: 1.6;
   }
 
   .quem-somos-slogan {
-    font-size: 23px;
+    font-size: 22px;
     margin: 25px 10px 40px;
   }
 
@@ -311,19 +322,20 @@
   }
 
   .equipe-titulo {
-    font-size: 27px;
+    font-size: 26px;
     margin-bottom: 25px;
   }
 
   .equipe-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
+    gap: 15px;
   }
 
   .membro-card {
     width: 100%;
-    padding: 18px 8px;
+    min-width: 0;
+    padding: 15px 8px;
   }
 
   .membro-foto-container {
@@ -340,33 +352,32 @@
   }
 
   .rodape-container {
-    flex-direction: column;
-    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
     text-align: center;
-    padding: 20px 15px;
   }
 
-  .rodape-citacao {
+  .rodape-citacao,
+  .rodape-saudacao {
     text-align: center;
-    line-height: 1.6;
   }
 }
 
 @media (max-width: 380px) {
   .hero-secao {
-    padding: 40px 12px;
+    padding: 28px 12px;
   }
 
   .hero-titulo {
     font-size: 36px;
   }
 
-  .equipe-container {
-    grid-template-columns: 1fr;
+  .recursos-container {
+    gap: 20px 8px;
   }
 
-  .membro-card {
-    max-width: 240px;
-    margin: auto;
+  .recurso-texto {
+    font-size: 10px;
   }
 }
